@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корочки.есть - Меню</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка с навигацией -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">Корочки<span class="accent">.есть</span></a></h1>
+                <p class="slogan">Лучшая пицца в городе!</p>
+            </div>
+            
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="menu.html" class="active">Меню</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="order.html">Заказать</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="order.html" class="btn btn-primary">Заказать онлайн</a>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Заголовок страницы -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Наше меню</h1>
+                <p>Выберите свою любимую пиццу или откройте для себя новый вкус!</p>
+            </div>
+        </section>
+
+        <!-- Категории меню -->
+        <section class="menu-categories">
+            <div class="container">
+                <div class="categories-tabs">
+                    <button class="category-tab active" data-category="pizza">Пиццы</button>
+                    <button class="category-tab" data-category="snacks">Закуски</button>
+                    <button class="category-tab" data-category="drinks">Напитки</button>
+                    <button class="category-tab" data-category="desserts">Десерты</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Меню пицц (по умолчанию показано) -->
+        <section class="menu-section active" id="pizza-menu">
+            <div class="container">
+                <h2 class="section-title">Пиццы</h2>
+                <div class="menu-grid">
+                    <!-- Пицца 1 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/margarita.jfif" alt="Маргарита">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Маргарита</h3>
+                                <span class="price">450 ₽</span>
+                            </div>
+                            <p>Классическая итальянская пицца с томатным соусом, моцареллой и свежим базиликом</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">450 г</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Пицца 2 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/peperoni.jfif" alt="Пепперони">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Пепперони</h3>
+                                <span class="price">550 ₽</span>
+                            </div>
+                            <p>Острая пицца с колбасками пепперони, моцареллой и томатным соусом</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">500 г</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Пицца 3 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/surnaya.jfif" alt="4 сыра">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Четыре сыра</h3>
+                                <span class="price">600 ₽</span>
+                            </div>
+                            <p>Нежная пицца с моцареллой, пармезаном, дор блю и горгондзолой</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">480 г</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Пицца 4 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/pizza-hawaiian.jpg" alt="Гавайская">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Гавайская</h3>
+                                <span class="price">520 ₽</span>
+                            </div>
+                            <p>Пицца с курицей, ананасами, моцареллой и томатным соусом</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">500 г</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Пицца 5 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/pizza-meat.jpg" alt="Мясная">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Мясная</h3>
+                                <span class="price">650 ₽</span>
+                            </div>
+                            <p>Сытная пицца с ветчиной, пепперони, беконом, курицей и моцареллой</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">550 г</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Пицца 6 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/pizza-veggie.jpg" alt="Овощная">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Овощная</h3>
+                                <span class="price">480 ₽</span>
+                            </div>
+                            <p>Вегетарианская пицца с перцем, помидорами, луком, грибами и оливками</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">460 г</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Меню закусок (скрыто по умолчанию) -->
+        <section class="menu-section" id="snacks-menu">
+            <div class="container">
+                <h2 class="section-title">Закуски</h2>
+                <div class="menu-grid">
+                    <!-- Закуска 1 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/garlic-bread.jpg" alt="Чесночные гренки">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Чесночные гренки</h3>
+                                <span class="price">220 ₽</span>
+                            </div>
+                            <p>Хрустящие гренки с чесночным соусом и зеленью</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">200 г</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Закуска 2 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/nuggets.jpg" alt="Куриные наггетсы">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Куриные наггетсы</h3>
+                                <span class="price">280 ₽</span>
+                            </div>
+                            <p>Хрустящие куриные наггетсы с соусом на выбор</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">250 г</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Закуска 3 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/salad.jpg" alt="Цезарь">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Салат Цезарь</h3>
+                                <span class="price">320 ₽</span>
+                            </div>
+                            <p>Салат с курицей, листьями салата, пармезаном и соусом Цезарь</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">300 г</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Меню напитков (скрыто по умолчанию) -->
+        <section class="menu-section" id="drinks-menu">
+            <div class="container">
+                <h2 class="section-title">Напитки</h2>
+                <div class="menu-grid">
+                    <!-- Напиток 1 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/cola.jpg" alt="Кола">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Кола</h3>
+                                <span class="price">120 ₽</span>
+                            </div>
+                            <p>Освежающий газированный напиток</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">500 мл</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Напиток 2 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/juice.jpg" alt="Сок">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Апельсиновый сок</h3>
+                                <span class="price">150 ₽</span>
+                            </div>
+                            <p>Натуральный апельсиновый сок</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">330 мл</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Напиток 3 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/water.jpg" alt="Вода">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Минеральная вода</h3>
+                                <span class="price">80 ₽</span>
+                            </div>
+                            <p>Газированная или негазированная вода</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">500 мл</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Меню десертов (скрыто по умолчанию) -->
+        <section class="menu-section" id="desserts-menu">
+            <div class="container">
+                <h2 class="section-title">Десерты</h2>
+                <div class="menu-grid">
+                    <!-- Десерт 1 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/tiramisu.jpg" alt="Тирамису">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Тирамису</h3>
+                                <span class="price">250 ₽</span>
+                            </div>
+                            <p>Классический итальянский десерт с кофе и маскарпоне</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">150 г</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Десерт 2 -->
+                    <div class="menu-item">
+                        <div class="menu-item-img">
+                            <img src="images/cheesecake.jpg" alt="Чизкейк">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Чизкейк</h3>
+                                <span class="price">280 ₽</span>
+                            </div>
+                            <p>Нежный чизкейк с ягодным соусом</p>
+                            <div class="menu-item-footer">
+                                <span class="weight">180 г</span>
+                                <a href="order.html" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Корочки<span class="accent">.есть</span></h3>
+                    <p>Лучшая пицца в городе с 2010 года. Готовим с любовью!</p>
+                    <div class="social">
+                        <a href="https://vk.ru/stopplska11mar"><i class="fab fa-vk"></i></a>
+                        <a href="https://vk.ru/away.php?to=https%3A%2F%2Ft.me%2Fholinightt&utf=1"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Меню</h4>
+                    <ul>
+                        <li><a href="menu.html">Пиццы</a></li>
+                        <li><a href="menu.html">Закуски</a></li>
+                        <li><a href="menu.html">Напитки</a></li>
+                        <li><a href="menu.html">Десерты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> ул. Пиццерийная, 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@korochki-est.ru</li>
+                        <li><i class="fas fa-clock"></i> 10:00 - 23:00 ежедневно</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Подписка</h4>
+                    <p>Подпишитесь на новости и акции</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn btn-small">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Корочки.есть. Все права защищены.</p>
+                <p><a href="#">Политика конфиденциальности</a> | <a href="#">Условия использования</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Переключение категорий меню
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.category-tab');
+            const menuSections = document.querySelectorAll('.menu-section');
+            
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // Удаляем активный класс у всех вкладок
+                    tabs.forEach(t => t.classList.remove('active'));
+                    
+                    // Добавляем активный класс текущей вкладке
+                    this.classList.add('active');
+                    
+                    // Получаем категорию из data-атрибута
+                    const category = this.getAttribute('data-category');
+                    
+                    // Скрываем все секции меню
+                    menuSections.forEach(section => {
+                        section.classList.remove('active');
+                    });
+                    
+                    // Показываем выбранную секцию
+                    document.getElementById(`${category}-menu`).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

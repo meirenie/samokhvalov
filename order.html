@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корочки.есть - Заказать</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка с навигацией -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">Корочки<span class="accent">.есть</span></a></h1>
+                <p class="slogan">Лучшая пицца в городе!</p>
+            </div>
+            
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="order.html" class="active">Заказать</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="order.html" class="btn btn-primary">Заказать онлайн</a>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Заголовок страницы -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Оформить заказ</h1>
+                <p>Заполните форму ниже, чтобы заказать любимую пиццу с доставкой</p>
+            </div>
+        </section>
+
+        <!-- Форма заказа -->
+        <section class="order-section">
+            <div class="container">
+                <div class="order-container">
+                    <div class="order-form-container">
+                        <h2>Детали заказа</h2>
+                        <form id="order-form">
+                            <div class="form-group">
+                                <label for="name">Ваше имя *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Номер телефона *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="address">Адрес доставки *</label>
+                                <input type="text" id="address" name="address" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="time">Время доставки</label>
+                                <select id="time" name="time">
+                                    <option value="asap">Как можно скорее</option>
+                                    <option value="30">Через 30 минут</option>
+                                    <option value="60">Через 1 час</option>
+                                    <option value="90">Через 1,5 часа</option>
+                                    <option value="120">Через 2 часа</option>
+                                    <option value="specific">Конкретное время</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="payment">Способ оплаты</label>
+                                <select id="payment" name="payment">
+                                    <option value="cash">Наличными при получении</option>
+                                    <option value="card">Картой при получении</option>
+                                    <option value="online">Онлайн оплата картой</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="comments">Комментарии к заказу</label>
+                                <textarea id="comments" name="comments" rows="3" placeholder="Например: без лука, позвонить за 10 минут до доставки"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block">Оформить заказ</button>
+                        </form>
+                    </div>
+                    
+                    <div class="order-summary-container">
+                        <h2>Ваш заказ</h2>
+                        <div class="order-summary">
+                            <div class="order-items">
+                                <!-- Сюда будут добавляться выбранные товары -->
+                                <div class="empty-order">
+                                    <p>Выберите пиццу из меню</p>
+                                    <a href="menu.html" class="btn btn-secondary">Перейти в меню</a>
+                                </div>
+                            </div>
+                            
+                            <div class="order-totals">
+                                <div class="total-row">
+                                    <span>Сумма заказа:</span>
+                                    <span id="order-subtotal">0 ₽</span>
+                                </div>
+                                <div class="total-row">
+                                    <span>Доставка:</span>
+                                    <span id="delivery-cost">0 ₽</span>
+                                </div>
+                                <div class="total-row total">
+                                    <span>Итого:</span>
+                                    <span id="order-total">0 ₽</span>
+                                </div>
+                            </div>
+                            
+                            <div class="delivery-info">
+                                <h3>Информация о доставке</h3>
+                                <p><i class="fas fa-clock"></i> Доставка в течение 30 минут</p>
+                                <p><i class="fas fa-truck"></i> Бесплатная доставка при заказе от 1000 ₽</p>
+                                <p><i class="fas fa-map-marker-alt"></i> Доставляем в радиусе 10 км от пиццерии</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Рекомендуем попробовать -->
+        <section class="recommended">
+            <div class="container">
+                <h2 class="section-title">Рекомендуем попробовать</h2>
+                <div class="pizzas-grid">
+                    <div class="pizza-card" data-id="1" data-name="Маргарита" data-price="450">
+                        <div class="pizza-img">
+                            <img src="images/margarita.jfif" alt="Пицца Маргарита">
+                        </div>
+                        <h3>Маргарита</h3>
+                        <p>Классическая пицца с томатным соусом, моцареллой и базиликом</p>
+                        <div class="pizza-footer">
+                            <span class="price">450 ₽</span>
+                            <button class="btn btn-small add-to-order">Добавить</button>
+                        </div>
+                    </div>
+                    <div class="pizza-card" data-id="2" data-name="Пепперони" data-price="550">
+                        <div class="pizza-img">
+                            <img src="images/peperoni.jfif" alt="Пицца Пепперони">
+                        </div>
+                        <h3>Пепперони</h3>
+                        <p>Острая пицца с колбасками пепперони и сыром моцарелла</p>
+                        <div class="pizza-footer">
+                            <span class="price">550 ₽</span>
+                            <button class="btn btn-small add-to-order">Добавить</button>
+                        </div>
+                    </div>
+                    <div class="pizza-card" data-id="3" data-name="Четыре сыра" data-price="600">
+                        <div class="pizza-img">
+                            <img src="images/surnaya.jfif" alt="Пицца 4 сыра">
+                        </div>
+                        <h3>Четыре сыра</h3>
+                        <p>Пицца с моцареллой, пармезаном, дор блю и горгондзолой</p>
+                        <div class="pizza-footer">
+                            <span class="price">600 ₽</span>
+                            <button class="btn btn-small add-to-order">Добавить</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Корочки<span class="accent">.есть</span></h3>
+                    <p>Лучшая пицца в городе с 2010 года. Готовим с любовью!</p>
+                    <div class="social">
+                        <a href="https://vk.ru/stopplska11mar"><i class="fab fa-vk"></i></a>
+                        <a href="https://vk.ru/away.php?to=https%3A%2F%2Ft.me%2Fholinightt&utf=1"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Меню</h4>
+                    <ul>
+                        <li><a href="menu.html">Пиццы</a></li>
+                        <li><a href="menu.html">Закуски</a></li>
+                        <li><a href="menu.html">Напитки</a></li>
+                        <li><a href="menu.html">Десерты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> ул. Пиццерийная, 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@korochki-est.ru</li>
+                        <li><i class="fas fa-clock"></i> 10:00 - 23:00 ежедневно</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Подписка</h4>
+                    <p>Подпишитесь на новости и акции</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn btn-small">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Корочки.есть. Все права защищены.</p>
+                <p><a href="#">Политика конфиденциальности</a> | <a href="#">Условия использования</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="order.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корочки.есть - Контакты</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка с навигацией -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">Корочки<span class="accent">.есть</span></a></h1>
+                <p class="slogan">Лучшая пицца в городе!</p>
+            </div>
+            
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="order.html">Заказать</a></li>
+                    <li><a href="contacts.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="order.html" class="btn btn-primary">Заказать онлайн</a>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Заголовок страницы -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Контакты</h1>
+                <p>Свяжитесь с нами любым удобным способом</p>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section class="contacts-section">
+            <div class="container">
+                <div class="contacts-container">
+                    <div class="contact-info">
+                        <h2>Наши контакты</h2>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Адрес</h3>
+                                <p>ул. Пиццерийная, 15, г. Москва, 123456</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Телефон</h3>
+                                <p>+7 (999) 123-45-67</p>
+                                <p>Для заказов: +7 (999) 765-43-21</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>info@korochki-est.ru</p>
+                                <p>orders@korochki-est.ru (для заказов)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Часы работы</h3>
+                                <p>Пн-Чт: 10:00 - 23:00</p>
+                                <p>Пт-Сб: 10:00 - 00:00</p>
+                                <p>Вс: 10:00 - 22:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <h3>Мы в соцсетях</h3>
+                            <div class="social">
+                                <a href="https://vk.ru/stopplska11mar"><i class="fab fa-vk"></i></a>
+                                <a href="https://vk.ru/away.php?to=https%3A%2F%2Ft.me%2Fholinightt&utf=1"><i class="fab fa-telegram"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                                <a href="#"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <h2>Обратная связь</h2>
+                        <p>Есть вопросы или предложения? Напишите нам!</p>
+                        
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="contact-name">Ваше имя *</label>
+                                <input type="text" id="contact-name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-email">Ваш email *</label>
+                                <input type="email" id="contact-email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-phone">Номер телефона</label>
+                                <input type="tel" id="contact-phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-subject">Тема</label>
+                                <select id="contact-subject" name="subject">
+                                    <option value="question">Вопрос</option>
+                                    <option value="suggestion">Предложение</option>
+                                    <option value="complaint">Жалоба</option>
+                                    <option value="cooperation">Сотрудничество</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-message">Сообщение *</label>
+                                <textarea id="contact-message" name="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block">Отправить сообщение</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Карта -->
+                <div class="map-container">
+                    <h2 class="section-title">Мы на карте</h2>
+                    <div class="map-placeholder">
+                        <div class="map-info">
+                            <h3>Как добраться</h3>
+                            <p>Мы находимся в центре города, рядом с метро "Пиццерийная".</p>
+                            <p>От метро идите прямо 200 метров, затем поверните направо.</p>
+                            <p>Рядом с нами есть парковка на 20 автомобилей.</p>
+                        </div>
+                        <div class="map-image">
+                            <!-- Здесь могла бы быть карта, например от Яндекс.Карт или Google Maps -->
+                            <div class="map-simulator">
+                                <div class="map-point">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div class="map-tooltip">Корочки.есть</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Филиалы -->
+                <div class="branches">
+                    <h2 class="section-title">Наши филиалы</h2>
+                    <div class="branches-grid">
+                        <div class="branch">
+                            <h3>Центральный</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> ул. Пиццерийная, 15</p>
+                            <p><i class="fas fa-phone"></i> +7 (999) 123-45-67</p>
+                            <p><i class="fas fa-clock"></i> 10:00 - 23:00 ежедневно</p>
+                        </div>
+                        <div class="branch">
+                            <h3>Северный</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> пр. Северный, 42</p>
+                            <p><i class="fas fa-phone"></i> +7 (999) 123-45-68</p>
+                            <p><i class="fas fa-clock"></i> 10:00 - 22:00 ежедневно</p>
+                        </div>
+                        <div class="branch">
+                            <h3>Западный</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> ул. Западная, 7</p>
+                            <p><i class="fas fa-phone"></i> +7 (999) 123-45-69</p>
+                            <p><i class="fas fa-clock"></i> 11:00 - 23:00 ежедневно</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Корочки<span class="accent">.есть</span></h3>
+                    <p>Лучшая пицца в городе с 2010 года. Готовим с любовью!</p>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Меню</h4>
+                    <ul>
+                        <li><a href="menu.html">Пиццы</a></li>
+                        <li><a href="menu.html">Закуски</a></li>
+                        <li><a href="menu.html">Напитки</a></li>
+                        <li><a href="menu.html">Десерты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> ул. Пиццерийная, 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@korochki-est.ru</li>
+                        <li><i class="fas fa-clock"></i> 10:00 - 23:00 ежедневно</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Подписка</h4>
+                    <p>Подпишитесь на новости и акции</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn btn-small">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Корочки.есть. Все права защищены.</p>
+                <p><a href="#">Политика конфиденциальности</a> | <a href="#">Условия использования</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Обработка формы обратной связи
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contact-form');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // В реальном проекте здесь была бы отправка данных на сервер
+                    alert('Спасибо за ваше сообщение! Мы свяжемся с вами в ближайшее время.');
+                    contactForm.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>

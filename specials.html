@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корочки.есть - Акции и спецпредложения</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка с навигацией -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">Корочки<span class="accent">.есть</span></a></h1>
+                <p class="slogan">Лучшая пицца в городе!</p>
+            </div>
+            
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="specials.html" class="active">Акции</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="order.html">Заказать</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="order.html" class="btn btn-primary">Заказать онлайн</a>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Заголовок страницы -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Акции и спецпредложения</h1>
+                <p>Выгодные предложения для наших клиентов</p>
+            </div>
+        </section>
+
+        <!-- Текущие акции -->
+        <section class="specials-section">
+            <div class="container">
+                <h2 class="section-title">Текущие акции</h2>
+                
+                <div class="specials-grid">
+                    <!-- Акция 1 -->
+                    <div class="special-card special-offer">
+                        <div class="special-badge">Хит!</div>
+                        <div class="special-img">
+                            <img src="images/pizza-combo.jpg" alt="Комбо пицца">
+                        </div>
+                        <div class="special-content">
+                            <h3>Комбо "Семейное"</h3>
+                            <p class="special-description">2 большие пиццы на выбор + напиток 1л + чесночные гренки</p>
+                            <div class="special-price">
+                                <span class="old-price">1450 ₽</span>
+                                <span class="new-price">1199 ₽</span>
+                            </div>
+                            <p class="special-save">Экономия 251 ₽</p>
+                            <div class="special-details">
+                                <p><i class="fas fa-calendar"></i> До 30 декабря 2023</p>
+                                <p><i class="fas fa-info-circle"></i> Акция действует при заказе на сайте</p>
+                            </div>
+                            <a href="order.html" class="btn btn-primary btn-block">Заказать со скидкой</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Акция 2 -->
+                    <div class="special-card">
+                        <div class="special-badge">Новинка</div>
+                        <div class="special-img">
+                            <img src="images/pizza-delivery.jpg" alt="Бесплатная доставка">
+                        </div>
+                        <div class="special-content">
+                            <h3>Бесплатная доставка</h3>
+                            <p class="special-description">Закажите от 1000 ₽ и получите бесплатную доставку</p>
+                            <div class="special-price">
+                                <span class="new-price">0 ₽ за доставку</span>
+                            </div>
+                            <p class="special-save">Экономия до 200 ₽</p>
+                            <div class="special-details">
+                                <p><i class="fas fa-clock"></i> Ежедневно с 10:00 до 18:00</p>
+                                <p><i class="fas fa-map-marker-alt"></i> В радиусе 5 км от пиццерии</p>
+                            </div>
+                            <a href="order.html" class="btn btn-primary btn-block">Заказать с доставкой</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Акция 3 -->
+                    <div class="special-card">
+                        <div class="special-badge">Скидка 20%</div>
+                        <div class="special-img">
+                            <img src="images/pizza-birthday.jpg" alt="День рождения">
+                        </div>
+                        <div class="special-content">
+                            <h3>Скидка в день рождения</h3>
+                            <p class="special-description">20% скидка на весь заказ в ваш день рождения</p>
+                            <div class="special-price">
+                                <span class="new-price">-20% на весь заказ</span>
+                            </div>
+                            <p class="special-save">Действует 3 дня</p>
+                            <div class="special-details">
+                                <p><i class="fas fa-gift"></i> Предъявите документ о дне рождения</p>
+                                <p><i class="fas fa-users"></i> Скидка не суммируется с другими акциями</p>
+                            </div>
+                            <a href="order.html" class="btn btn-primary btn-block">Заказать со скидкой</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Акция 4 -->
+                    <div class="special-card">
+                        <div class="special-badge">2 по цене 1</div>
+                        <div class="special-img">
+                            <img src="images/pizza-two-for-one.jpg" alt="Две по цене одной">
+                        </div>
+                        <div class="special-content">
+                            <h3>Две пиццы по цене одной</h3>
+                            <p class="special-description">При заказе двух пицц "Маргарита" вторая в подарок</p>
+                            <div class="special-price">
+                                <span class="old-price">900 ₽</span>
+                                <span class="new-price">450 ₽</span>
+                            </div>
+                            <p class="special-save">Экономия 450 ₽</p>
+                            <div class="special-details">
+                                <p><i class="fas fa-calendar"></i> По понедельникам и средам</p>
+                                <p><i class="fas fa-pizza-slice"></i> Только для пиццы "Маргарита"</p>
+                            </div>
+                            <a href="order.html" class="btn btn-primary btn-block">Воспользоваться акцией</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Бонусная программа -->
+        <section class="bonus-section">
+            <div class="container">
+                <h2 class="section-title">Бонусная программа</h2>
+                
+                <div class="bonus-program">
+                    <div class="bonus-info">
+                        <h3>Накопительная система лояльности</h3>
+                        <p>Станьте участником программы лояльности "Корочки.есть" и получайте бонусы за каждую покупку!</p>
+                        
+                        <div class="bonus-features">
+                            <div class="bonus-feature">
+                                <div class="bonus-icon">
+                                    <i class="fas fa-coins"></i>
+                                </div>
+                                <div class="bonus-text">
+                                    <h4>1 бонус = 1 рубль</h4>
+                                    <p>За каждый заказ начисляются бонусы, которые можно потратить на следующие покупки</p>
+                                </div>
+                            </div>
+                            
+                            <div class="bonus-feature">
+                                <div class="bonus-icon">
+                                    <i class="fas fa-gift"></i>
+                                </div>
+                                <div class="bonus-text">
+                                    <h4>Подарок на день рождения</h4>
+                                    <p>В ваш день рождения получайте специальный подарок от пиццерии</p>
+                                </div>
+                            </div>
+                            
+                            <div class="bonus-feature">
+                                <div class="bonus-icon">
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="bonus-text">
+                                    <h4>Эксклюзивные предложения</h4>
+                                    <p>Участники программы получают доступ к специальным акциям и новинкам</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bonus-cta">
+                            <a href="#" class="btn btn-primary" id="join-bonus-program">Присоединиться к программе</a>
+                        </div>
+                    </div>
+                    
+                    <div class="bonus-visual">
+                        <div class="bonus-card">
+                            <div class="bonus-card-header">
+                                <h4>Карта лояльности</h4>
+                                <span class="bonus-card-status">Gold</span>
+                            </div>
+                            <div class="bonus-card-body">
+                                <div class="bonus-card-number">
+                                    <span>**** **** **** 1234</span>
+                                </div>
+                                <div class="bonus-card-balance">
+                                    <p>Баланс бонусов</p>
+                                    <h3>1 250 <span>бонусов</span></h3>
+                                </div>
+                                <div class="bonus-card-name">
+                                    <p>Имя держателя</p>
+                                    <h4>Иван Иванов</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Расписание акций -->
+        <section class="schedule-section">
+            <div class="container">
+                <h2 class="section-title">Расписание акций</h2>
+                
+                <div class="schedule-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>День недели</th>
+                                <th>Акция</th>
+                                <th>Время действия</th>
+                                <th>Условия</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Понедельник</td>
+                                <td>Две пиццы "Маргарита" по цене одной</td>
+                                <td>Весь день</td>
+                                <td>Только при заказе через сайт</td>
+                            </tr>
+                            <tr>
+                                <td>Вторник</td>
+                                <td>Скидка 15% на все вегетарианские пиццы</td>
+                                <td>12:00 - 18:00</td>
+                                <td>При заказе от 800 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Среда</td>
+                                <td>Две пиццы "Маргарита" по цене одной</td>
+                                <td>Весь день</td>
+                                <td>Только при заказе через сайт</td>
+                            </tr>
+                            <tr>
+                                <td>Четверг</td>
+                                <td>Бесплатные чесночные гренки к любой пицце</td>
+                                <td>16:00 - 22:00</td>
+                                <td>При заказе от 600 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Пятница</td>
+                                <td>Скидка 10% на все заказы</td>
+                                <td>10:00 - 16:00</td>
+                                <td>Только для самовывоза</td>
+                            </tr>
+                            <tr>
+                                <td>Суббота</td>
+                                <td>Детская пицца в подарок</td>
+                                <td>11:00 - 15:00</td>
+                                <td>При заказе от 1000 ₽, детям до 10 лет</td>
+                            </tr>
+                            <tr>
+                                <td>Воскресенье</td>
+                                <td>Семейное комбо со скидкой 20%</td>
+                                <td>Весь день</td>
+                                <td>Только для семей от 3 человек</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма подписки на акции -->
+        <section class="subscribe-special-section">
+            <div class="container">
+                <div class="subscribe-special">
+                    <div class="subscribe-content">
+                        <h2>Подпишитесь на акции</h2>
+                        <p>Получайте информацию о новых акциях и специальных предложениях первыми</p>
+                        <ul class="subscribe-benefits">
+                            <li><i class="fas fa-check"></i> Эксклюзивные предложения только для подписчиков</li>
+                            <li><i class="fas fa-check"></i> Уведомления о скидках и акциях</li>
+                            <li><i class="fas fa-check"></i> Рецепты и советы от наших пиццайоло</li>
+                            <li><i class="fas fa-check"></i> Поздравления с днем рождения и подарки</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="subscribe-form-special">
+                        <form id="subscribe-special-form">
+                            <div class="form-group">
+                                <label for="subscribe-name">Имя</label>
+                                <input type="text" id="subscribe-name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subscribe-email">Email *</label>
+                                <input type="email" id="subscribe-email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subscribe-phone">Телефон</label>
+                                <input type="tel" id="subscribe-phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="subscribe-agreement" name="agreement" required>
+                                <label for="subscribe-agreement">Я соглашаюсь на обработку персональных данных и получение рекламных рассылок</label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block">Подписаться на акции</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Корочки<span class="accent">.есть</span></h3>
+                    <p>Лучшая пицца в городе с 2010 года. Готовим с любовью!</p>
+                    <div class="social">
+                        <a href="https://vk.ru/stopplska11mar"><i class="fab fa-vk"></i></a>
+                        <a href="https://vk.ru/away.php?to=https%3A%2F%2Ft.me%2Fholinightt&utf=1"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Меню</h4>
+                    <ul>
+                        <li><a href="menu.html">Пиццы</a></li>
+                        <li><a href="menu.html">Закуски</a></li>
+                        <li><a href="menu.html">Напитки</a></li>
+                        <li><a href="menu.html">Десерты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> ул. Пиццерийная, 15</li>
+                        <li><i class="fas fa-phone"></i> +7 (999) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@korochki-est.ru</li>
+                        <li><i class="fas fa-clock"></i> 10:00 - 23:00 ежедневно</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Акции</h4>
+                    <ul>
+                        <li><a href="specials.html">Текущие акции</a></li>
+                        <li><a href="specials.html">Бонусная программа</a></li>
+                        <li><a href="specials.html">Расписание</a></li>
+                        <li><a href="specials.html">Подписка на акции</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Корочки.есть. Все права защищены.</p>
+                <p><a href="#">Политика конфиденциальности</a> | <a href="#">Условия использования</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для бонусной программы -->
+    <div class="modal" id="bonus-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Присоединиться к бонусной программе</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="bonus-form">
+                    <div class="form-group">
+                        <label for="bonus-name">Имя *</label>
+                        <input type="text" id="bonus-name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bonus-phone">Телефон *</label>
+                        <input type="tel" id="bonus-phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bonus-email">Email *</label>
+                        <input type="email" id="bonus-email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bonus-birthday">Дата рождения</label>
+                        <input type="date" id="bonus-birthday" name="birthday">
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="bonus-agreement" name="agreement" required>
+                        <label for="bonus-agreement">Я соглашаюсь с правилами бонусной программы</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block">Стать участником</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+    <script>
+        // Обработка формы подписки на акции
+        document.addEventListener('DOMContentLoaded', function() {
+            const subscribeForm = document.getElementById('subscribe-special-form');
+            const bonusModal = document.getElementById('bonus-modal');
+            const joinBonusBtn = document.getElementById('join-bonus-program');
+            const bonusForm = document.getElementById('bonus-form');
+            const modalClose = document.querySelector('.modal-close');
+            
+            // Подписка на акции
+            if (subscribeForm) {
+                subscribeForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const email = this.querySelector('#subscribe-email').value;
+                    const name = this.querySelector('#subscribe-name').value;
+                    
+                    // В реальном проекте здесь была бы отправка данных на сервер
+                    alert(`Спасибо, ${name}! Вы подписались на акции. Информация будет приходить на ${email}`);
+                    this.reset();
+                });
+            }
+            
+            // Бонусная программа - открытие модального окна
+            if (joinBonusBtn) {
+                joinBonusBtn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    bonusModal.style.display = 'block';
+                    document.body.style.overflow = 'hidden';
+                });
+            }
+            
+            // Закрытие модального окна
+            if (modalClose) {
+                modalClose.addEventListener('click', function() {
+                    bonusModal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                });
+            }
+            
+            // Закрытие модального окна при клике вне его
+            window.addEventListener('click', function(e) {
+                if (e.target === bonusModal) {
+                    bonusModal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            });
+            
+            // Обработка формы бонусной программы
+            if (bonusForm) {
+                bonusForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const name = this.querySelector('#bonus-name').value;
+                    
+                    // В реальном проекте здесь была бы отправка данных на сервер
+                    alert(`Поздравляем, ${name}! Вы стали участником бонусной программы. Ваша карта будет готова в течение 24 часов.`);
+                    
+                    // Закрываем модальное окно
+                    bonusModal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                    this.reset();
+                });
+            }
+            
+            // Добавляем стили для модального окна
+            const modalStyle = document.createElement('style');
+            modalStyle.textContent = `
+                .modal {
+                    display: none;
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background-color: rgba(0, 0, 0, 0.7);
+                    z-index: 10000;
+                    animation: fadeIn 0.3s ease;
+                }
+                
+                .modal-content {
+                    position: relative;
+                    background-color: white;
+                    margin: 5% auto;
+                    width: 90%;
+                    max-width: 500px;
+                    border-radius: 10px;
+                    padding: 30px;
+                    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                    animation: fadeInUp 0.3s ease 0.1s forwards;
+                    opacity: 0;
+                }
+                
+                .modal-header {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    margin-bottom: 25px;
+                    padding-bottom: 15px;
+                    border-bottom: 1px solid #eee;
+                }
+                
+                .modal-header h3 {
+                    margin: 0;
+                }
+                
+                .modal-close {
+                    background: none;
+                    border: none;
+                    font-size: 1.8rem;
+                    cursor: pointer;
+                    color: #888;
+                    transition: color 0.3s ease;
+                }
+                
+                .modal-close:hover {
+                    color: #333;
+                }
+                
+                .checkbox-group {
+                    display: flex;
+                    align-items: flex-start;
+                    margin-bottom: 20px;
+                }
+                
+                .checkbox-group input {
+                    margin-right: 10px;
+                    margin-top: 5px;
+                }
+                
+                .checkbox-group label {
+                    font-size: 0.9rem;
+                }
+                
+                .special-card {
+                    position: relative;
+                    background-color: white;
+                    border-radius: 10px;
+                    overflow: hidden;
+                    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+                    transition: transform 0.3s ease;
+                }
+                
+                .special-card:hover {
+                    transform: translateY(-10px);
+                    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+                }
+                
+                .special-badge {
+                    position: absolute;
+                    top: 15px;
+                    right: 15px;
+                    background-color: #ff6b35;
+                    color: white;
+                    padding: 5px 15px;
+                    border-radius: 20px;
+                    font-weight: bold;
+                    font-size: 0.9rem;
+                    z-index: 2;
+                }
+                
+                .special-img {
+                    height: 200px;
+                    overflow: hidden;
+                }
+                
+                .special-img img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    transition: transform 0.5s ease;
+                }
+                
+                .special-card:hover .special-img img {
+                    transform: scale(1.05);
+                }
+                
+                .special-content {
+                    padding: 25px;
+                }
+                
+                .special-content h3 {
+                    margin-bottom: 10px;
+                    font-size: 1.4rem;
+                }
+                
+                .special-description {
+                    color: #666;
+                    margin-bottom: 15px;
+                }
+                
+                .special-price {
+                    display: flex;
+                    align-items: center;
+                    gap: 15px;
+                    margin-bottom: 10px;
+                }
+                
+                .old-price {
+                    text-decoration: line-through;
+                    color: #999;
+                    font-size: 1.1rem;
+                }
+                
+                .new-price {
+                    color: #ff6b35;
+                    font-size: 1.5rem;
+                    font-weight: bold;
+                }
+                
+                .special-save {
+                    color: #4CAF50;
+                    font-weight: bold;
+                    margin-bottom: 15px;
+                }
+                
+                .special-details p {
+                    display: flex;
+                    align-items: center;
+                    margin-bottom: 8px;
+                    font-size: 0.9rem;
+                    color: #666;
+                }
+                
+                .special-details i {
+                    margin-right: 8px;
+                    color: #ff6b35;
+                }
+                
+                .specials-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                    gap: 30px;
+                    margin-bottom: 60px;
+                }
+                
+                .bonus-program {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 50px;
+                    align-items: center;
+                    margin-bottom: 60px;
+                }
+                
+                .bonus-features {
+                    margin: 30px 0;
+                }
+                
+                .bonus-feature {
+                    display: flex;
+                    margin-bottom: 25px;
+                }
+                
+                .bonus-icon {
+                    flex: 0 0 50px;
+                    font-size: 1.8rem;
+                    color: #ff6b35;
+                    margin-right: 15px;
+                }
+                
+                .bonus-card {
+                    background: linear-gradient(135deg, #ff9a5c 0%, #ff6b35 100%);
+                    border-radius: 15px;
+                    padding: 25px;
+                    color: white;
+                    box-shadow: 0 10px 30px rgba(255, 107, 53, 0.3);
+                }
+                
+                .bonus-card-header {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    margin-bottom: 30px;
+                }
+                
+                .bonus-card-status {
+                    background-color: rgba(255, 255, 255, 0.2);
+                    padding: 5px 15px;
+                    border-radius: 20px;
+                    font-weight: bold;
+                }
+                
+                .bonus-card-balance h3 {
+                    font-size: 2.5rem;
+                    margin: 10px 0;
+                }
+                
+                .bonus-card-balance span {
+                    font-size: 1rem;
+                }
+                
+                .schedule-table {
+                    overflow-x: auto;
+                    margin-bottom: 60px;
+                }
+                
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+                
+                th, td {
+                    padding: 15px;
+                    text-align: left;
+                    border-bottom: 1px solid #eee;
+                }
+                
+                th {
+                    background-color: #f8f8f8;
+                    font-weight: 600;
+                }
+                
+                tr:hover {
+                    background-color: #f8f8f8;
+                }
+                
+                .subscribe-special {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 50px;
+                    background: linear-gradient(135deg, #fff8f0 0%, #ffe8d6 100%);
+                    padding: 50px;
+                    border-radius: 15px;
+                }
+                
+                .subscribe-benefits {
+                    margin: 20px 0;
+                }
+                
+                .subscribe-benefits li {
+                    display: flex;
+                    align-items: flex-start;
+                    margin-bottom: 10px;
+                }
+                
+                .subscribe-benefits i {
+                    color: #4CAF50;
+                    margin-right: 10px;
+                    margin-top: 3px;
+                }
+                
+                @media (max-width: 768px) {
+                    .specials-grid {
+                        grid-template-columns: 1fr;
+                    }
+                    
+                    .bonus-program,
+                    .subscribe-special {
+                        grid-template-columns: 1fr;
+                    }
+                    
+                    .schedule-table table {
+                        font-size: 0.9rem;
+                    }
+                }
+            `;
+            document.head.appendChild(modalStyle);
+        });
+    </script>
+</body>
+</html>
